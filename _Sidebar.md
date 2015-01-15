@@ -8,6 +8,9 @@
 1. [[What is a command processor]]
 1. [[Caching Results]]
 
+#### Advanced Topics
+1. ComponentModelMetaDataExtractor
+
 #### Susanoo.SqlServer
 * [[Features|sqlserver-features]]
 * [[Table-Valued Parameters|sqlserver-tvp-usage]]
