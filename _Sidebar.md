@@ -9,7 +9,7 @@
 1. [[Caching Results]]
 
 #### Advanced Topics
-1. ComponentModelMetaDataExtractor
+1. [[IPropertyMetadataExtractor]]
 
 #### Susanoo.SqlServer
 * [[Features|sqlserver-features]]
