@@ -8,7 +8,7 @@
 
 #### Susanoo.SqlServer
 * [[Features|sqlserver-features]]
-* [[Table-Valued Parameter Usage|sqlserver-tvp-usage]]
+* [[Table-Valued Parameters|sqlserver-tvp-usage]]
 
 #### Susanoo.Json
 * [[Usage|json-usage]]
