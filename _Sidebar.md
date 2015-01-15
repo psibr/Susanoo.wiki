@@ -5,6 +5,8 @@
   - [[NonQuery]]
   - [[Scalar]]
   - [[ResultSets]]
+1. [[What is a command processor]]
+1. [[Named vs Unnamed Command Processors]]
 1. [[Caching Results]]
 
 #### Susanoo.SqlServer
