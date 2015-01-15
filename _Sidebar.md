@@ -1,6 +1,6 @@
 ## Getting Started
 1. [[Introduction]]
-1. [[Exploring the Nancy module]]
+1. [[Command Manager, the root of all things]]
 1. **Routing**
   - [[Defining Routes]]
   - [[Custom Routing]]
