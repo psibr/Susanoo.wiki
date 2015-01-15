@@ -1,6 +1,6 @@
 ## Getting Started
 1. [[Introduction]]
-1. [[Exploring the CommandManager]]
+1. [[Exploring CommandManager]]
 1. **Defining Commands**
   - [[NonQuery]]
   - [[Scalar]]
