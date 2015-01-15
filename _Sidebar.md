@@ -5,6 +5,7 @@
   - [[NonQuery]]
   - [[Scalar]]
   - [[ResultSets]]
+1. [[Caching Results]]
 
 #### Susanoo.SqlServer
 * [[Features|sqlserver-features]]
