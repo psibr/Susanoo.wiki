@@ -6,9 +6,9 @@
   - [[Scalar]]
   - [[ResultSets]]
 
-## Susanoo.SqlServer
+#### Susanoo.SqlServer
 * [[Features|sqlserver-features]]
 * [[Table-Valued Parameter Usage|sqlserver-tvp-usage]]
 
-## Susanoo.Json
+#### Susanoo.Json
 * [[Usage|json-usage]]
