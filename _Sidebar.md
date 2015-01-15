@@ -1,5 +1,5 @@
 ## Getting Started
-1. [[Introduction]]
+1. [[Introduction|Home]]
 1. [[Exploring CommandManager]]
 1. **Defining Commands**
   - [[NonQuery]]
