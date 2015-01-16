@@ -4,7 +4,7 @@ This allows for compiling code on-the-fly to map query results to POCOs or dynam
 Projects like this are often known as MicroORMs.
 
 ####How does it perform
-Quite exceptionally fast. [Benchmarks](https://github.com/StackExchange/dapper-dot-net/pull/217) have shown Susanoo is a top contender in the MicroORM space with VERY close speeds to PetaPOCO and Dapper, about the same as Dapper and a tad bit faster than PetaPOCO.
+Quite exceptionally fast. [Benchmarks](https://github.com/StackExchange/dapper-dot-net/pull/217) have shown Susanoo is a top contender in the MicroORM space on par with PetaPOCO and Dapper, about the same as Dapper and a tad bit faster than PetaPOCO.
 
 ####Why choose Susanoo over Dapper or PetaPOCO
 There is no hard and fast rule and each solution has its pros and cons to the others; as long as you choose to use a MicroORM over hand-coding ADO.NET, you made a good decision. 
