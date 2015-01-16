@@ -3,7 +3,8 @@
 1. **Defining Commands**
   - [[NonQuery]]
   - [[Scalar]]
-  - [[ResultSets]]
+  - [[Query]]
+  - [[Multiple ResultSet Query]]
 1. [[What is a command processor]]
 1. [[Caching Results]]
 
