@@ -8,7 +8,7 @@
 1. [[Caching Results]]
 
 #### Advanced Topics
-1. [[Exploring the CommandManager]]
+1. [[CommandManager]]
 1. [[IPropertyMetadataExtractor]]
 
 #### Susanoo.SqlServer
