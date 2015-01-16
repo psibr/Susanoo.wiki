@@ -18,7 +18,7 @@ ___
 
 ####DefineCommand
 
-Next we need to tell Susanoo what SQL command to execute. We do this be build a CommandExpression using the CommandManager.DefineCommand method which takes 2 parameters, the first is the CommandText and the second is the ```System.Data.CommandType``` enum which controls how ADO.NET sends the command to your SQL environment (Text or StoredProcedure). 
+Next we need to tell Susanoo what SQL command to execute. We do this be build a __CommandExpression__ using the CommandManager.DefineCommand method which takes 2 parameters, the first is the CommandText and the second is the ```System.Data.CommandType``` enum which controls how ADO.NET sends the command to your SQL environment (Text or StoredProcedure). 
 
 ```CSharp
 CommandManager.DefineCommand(@"UPDATE dbo.SomeTable 
