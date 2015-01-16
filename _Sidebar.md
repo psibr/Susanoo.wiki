@@ -1,6 +1,5 @@
 ## Getting Started
 1. [[Introduction|Home]]
-1. [[Exploring CommandManager]]
 1. **Defining Commands**
   - [[NonQuery]]
   - [[Scalar]]
@@ -9,6 +8,7 @@
 1. [[Caching Results]]
 
 #### Advanced Topics
+1. [[Exploring the CommandManager]]
 1. [[IPropertyMetadataExtractor]]
 
 #### Susanoo.SqlServer
