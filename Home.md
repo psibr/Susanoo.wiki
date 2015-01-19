@@ -9,5 +9,6 @@ Quite exceptionally fast. [Benchmarks](https://github.com/StackExchange/dapper-d
 ####Why Susanoo is the MicroORM of choice
 * Separation of command definition and execution
 * Simple and straightforward features
+* Absolutely no IL, we use Expression Trees instead which are much easier to follow
 * Result caching (the core team of Dapper has explicitly chosen not to support this)
-* Easily extensible (checkout Susanoo.SqlServer and Susanoo.Json in this repo or on NuGet!).
+* Easily extensible (checkout Susanoo.SqlServer and Susanoo.Json in this repo or on NuGet!)
