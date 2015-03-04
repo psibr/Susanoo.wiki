@@ -43,3 +43,6 @@
     * Custom mappings are registered in the bootstrapper.
     * Single responsibility interfaces at every step of command definition are easy extension points for extension methods.
     * A command modifier pipeline allows registering delegates/methods to adjust command text, command type, and parameters just before execution
+
+* Debugging
+    * Execution and mapping exceptions funnel into an overridable method in the bootstrapper OnExecutionException and provide command text and parameters involved.
