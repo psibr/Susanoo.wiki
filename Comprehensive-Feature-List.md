@@ -18,7 +18,7 @@
     * An additional object parameter on Execute allows for separating business parameters from control parameters. (security, sorting, paging, etc.)
     * A third parameter lets you create your own parameters and pass them to the call. (params DbParameter[] explicitParameters)
     * Output parameters are supported via explicitParameters.
-    * Table Valued Parameters in SQL Server is available in the Susanoo.SqlServer nuget package.
+    * Table Valued Parameters in SQL Server are available in the Susanoo.SqlServer nuget package.
 
 * Connection
     * Susanoo handles command life-cycle for you in most cases, but you can take control at any time.
