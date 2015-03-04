@@ -1,5 +1,3 @@
-Features
-
 * Commands Types
     * Scalar
     * NonQuery
