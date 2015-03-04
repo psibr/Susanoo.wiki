@@ -4,10 +4,10 @@ NonQuery commands or simply commands are the simplest to define so we will cover
 
 
 ####DatabaseManager
-The first step is to build a database manager. Susanoo's __CommandManager__ has a helper method to make this a uniform process.
+The first step is to build a database manager.
 
 ```CSharp
-using(var databaseManager = CommandManager.BuildDatabaseManager("ConnectionString"))
+using(var databaseManager = new DatabaseManager("ConnectionString"))
 {
 }
 ```
@@ -18,7 +18,7 @@ ___
 
 ####DefineCommand
 
-Next we need to tell Susanoo what SQL command to execute. We do this be build a __CommandExpression__ using the CommandManager.DefineCommand method which takes 2 parameters, the first is the CommandText and the second is the ```System.Data.CommandType``` enum which controls how ADO.NET sends the command to your SQL environment (Text or StoredProcedure). 
+Next we need to tell Susanoo what SQL command to execute. We do this be build a __CommandExpression__ using the CommandManager.DefineCommand method which takes 2 parameters, the first is the CommandText and the second is the ```System.Data.CommandType``` enum which controls how ADO.NET sends the command to your SQL environment (Text or StoredProcedure, Table is not supported in Susanoo). 
 
 ```CSharp
 CommandManager.DefineCommand(@"UPDATE dbo.SomeTable 
