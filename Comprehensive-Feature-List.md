@@ -6,7 +6,7 @@
     * SQL Text and Stored Procedure
 
 * Robust result mappings
-    * POCO (Plain Old CLR Object)
+    * POCO (Plain Old CLR Object) via Expression Trees
     * Dynamic
     * Built-in types for single column results (int, string, bool, DateTime, Guid, decimal, Int64, etc.)
     * Custom Mappings (For objects that are not POCOs that may have additional restrictions)
@@ -36,6 +36,11 @@
    * Simplified parameter handling
    * Lower risk than other solutions of left open connections.
    * An exceptionally good fit for repository and unit of work patterns. (We call them Contexts)
+
+* Command Modifiers (For CommandType.Text Only)
+   * .BuildWhereFilter wraps a provided SQL statement in a new select with a Where clause built from properties on a filter instance.
+   * .AddOrderBy Expression allows passing a parameter that gets injected into the wrapped SQL statement before execution and NOT included in parameter list.
+   * .OffSetFetch in Susanoo.SqlServer allows for SQL Server 2012 syntax of paging results, along with OrderBy and where filter, server-side data grids are cake.
 
 * Extensibility
     * Single entry point, CommandManager allows for less feature confusion.
