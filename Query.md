@@ -2,7 +2,7 @@
 
 [Query commands (msdn)][msdn-execute-query] or simply queries execute code and potentially retrieve 1 or multiple result sets. These can be `SELECT` statements or Stored Procedures. 
 
->**Note:** A [complete example](#Complete-Example) is available at the bottom of this page.
+>**Note:** A [complete example](#complete-example) is available at the bottom of this page.
 
 ##Prerequisite Steps
 
