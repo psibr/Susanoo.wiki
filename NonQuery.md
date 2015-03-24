@@ -2,7 +2,7 @@
 
 [NonQuery commands (msdn)][msdn-execute-nonquery] or simply commands are the simplest to define so we will cover them first. These are commonly `INSERT`, `UPDATE`, `DELETE`statements or Stored Procedures without results.
 
->**Note:** *A [complete example](Complete-Example) is available at the [bottom](#Complete Example) of this page.*
+>**Note:** A [complete example](Complete-Example) is available at the bottom of this page.
 
 ###Database Manager
 The first step is to build a database manager.
@@ -12,7 +12,7 @@ using(var databaseManager = new DatabaseManager("ConnectionString"))
 {
 }
 ```
->**Note:** *Remember when building a new `DatabaseManager` to always use the `using` keyword so that resources are cleaned up when you are done with it.*
+>**Note:** Remember when building a new `DatabaseManager` to always use the `using` keyword so that resources are cleaned up when you are done with it.
 
 
 
@@ -35,7 +35,7 @@ var updateCommand = CommandManager.DefineCommand(@"UPDATE dbo.SomeTable
        WHERE Id = @Id", CommandType.Text)
 	.Realize();
 ```
->**Note:** *We now have an executable ADO.NET command that we could save to a variable and use elsewhere or use it immediately, the latter which is what we will do now.*
+We now have an executable ADO.NET command that we could save to a variable and use elsewhere or use it immediately, the latter which is what we will do now.
 
 ###Execute
 To execute a command we need to call one of the available Execute methods on our `CommandProcessor` we just built, for this example we will use `ExecuteNonQuery`. All Execute methods share the same 3 parameters:
@@ -60,7 +60,7 @@ using(var databaseManager =
 	    .ExecuteNonQuery(databaseManager, new { Id = 5 });
 }
 ```
->**Note:** *For `UPDATE`, `INSERT`, and `DELETE` statements, the return value is the number of rows affected by the command. When a trigger exists on a table being inserted or updated, the return value includes the number of rows affected by both the insert or update operation and the number of rows affected by the trigger or triggers. For all other types of statements, the return value is `-1`. If a rollback occurs, the return value is also `-1`. *
+>**Note:** For `UPDATE`, `INSERT`, and `DELETE` statements, the return value is the number of rows affected by the command. When a trigger exists on a table being inserted or updated, the return value includes the number of rows affected by both the insert or update operation and the number of rows affected by the trigger or triggers. For all other types of statements, the return value is `-1`. If a rollback occurs, the return value is also `-1`.*
  
  >[MSDN: SqlCommand.ExecuteNonQuery Method][msdn-execute-nonquery]
 
