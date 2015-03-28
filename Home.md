@@ -1,1 +1,1 @@
-Docs are located [here](susanoo.torchpad.com).
+Docs are located [here](http://susanoo.torchpad.com).
